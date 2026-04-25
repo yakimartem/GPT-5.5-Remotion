@@ -1,6 +1,6 @@
 # GPT-5.5 Remotion
 
-Simple Remotion project with a short greeting animation.
+Remotion project with a Microsoft Fluent-inspired NodePlay promo animation.
 
 ## Requirements
 
@@ -25,7 +25,7 @@ npm start
 npm run build
 ```
 
-The rendered video is written to `out/hello-ready.mp4`.
+The rendered video is written to `out/nodeplay-promo.mp4`.
 
 ## Checks
 
